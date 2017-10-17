@@ -1,6 +1,6 @@
 # Vision
 
-An app that informs users about weather conditions and tidal heights in a specific location, so that surfers can decide the optimal time to surf.
+An app that informs users about weather conditions and tidal heights in a location chosen by the user, so that surfers can decide the optimal time to surf.
 
 This app values simplicity, practicality, and easy access.
 
