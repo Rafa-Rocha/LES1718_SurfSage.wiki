@@ -4,3 +4,4 @@ Here you can find all documentation pertaining to the project's concept and desi
 
 * [[Product Vision|Product Vision]]
 * [[Acceptance Tests|Acceptance Tests]]
+* [[UI Mockups|UI Mockups]]
