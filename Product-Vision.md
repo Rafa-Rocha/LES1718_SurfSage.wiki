@@ -4,7 +4,7 @@ An app that informs users about weather conditions and tidal heights in a specif
 
 This app values simplicity, practicality, and easy access.
 
-Contrary to other competing apps (Surfline, MagicSeaWeed, among others), it is a simpler, more focused app that goes straight to the point.
+Contrary to other competing apps and services (such as Surfline, MagicSeaWeed, among others), it is simpler and more focused, going straight to the point and not wasting the user's time with other things.
 
 # Technologies
 
