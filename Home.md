@@ -1,4 +1,4 @@
-# Welcome to the les1718-d wiki
+# Welcome to the LES1718_SurfSage wiki
 
 Here you can find all documentation pertaining to the project's concept and design.
 
