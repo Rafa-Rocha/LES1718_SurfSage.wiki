@@ -8,4 +8,6 @@ Contrary to other competing apps and services (such as Surfline, MagicSeaWeed, a
 
 # Technologies
 
-TBD
+
+
+[[images/uiMockups/ComponentDiagram.png]]
