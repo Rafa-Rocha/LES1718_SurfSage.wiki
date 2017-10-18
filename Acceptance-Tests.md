@@ -1,5 +1,5 @@
 * [[Check location selection|Location selection]]
-* [[Check display of weather conditions|Display of weather info]]
+* [[Check display of weather conditions|Display of Weather Conditions]]
 * [[Check display of tides info|Display of tides info]]
 * [[Check display of water temperature info|Display of Water Temperature]]
 * [[Check display of wind velocity|Display of wind velocity]]
