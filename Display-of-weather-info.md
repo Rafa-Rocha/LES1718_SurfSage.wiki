@@ -1,4 +1,3 @@
 | Test Scenario | Test Case     | Pre Condition | Pos Condition | Test Steps    | Test Data     | Expected Result  | Actual Result |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ---------------- | --------------|
 | Check location weather  |  check response on chosing location  | add location  | system retrieves information about the weather on that location | 1. Launch App 2. Enter location name 3. Select the desired location 4. Choose location | - | system shows information about weather and tidal stats | | 
-| Remove weather location  |  check response on removing saved location  | add location  | system deletes location from history | 1. Launch App 2. Choose location to delete 3. Delete location | - | system removes location from history| | 
