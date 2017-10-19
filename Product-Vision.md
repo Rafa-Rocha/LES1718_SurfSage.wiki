@@ -14,4 +14,5 @@ For the front end, the application will use the Angular 4 framework. This framew
 
 The back end will request data from multiple APIs provided by RESTful web services.
 
+# Component Diagram
 [[images/uiMockups/ComponentDiagram.png]]
