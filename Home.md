@@ -5,4 +5,4 @@ Here you can find all documentation pertaining to the project's concept and desi
 * [[Product Vision|Product Vision]]
 * [[UI Mockups|UI Mockups]]
 * [[Acceptance Tests|Acceptance Tests]]
-* [[Sprint 1|Sprint 1]]
+* [[Sprints|Sprints]]
