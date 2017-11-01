@@ -4,7 +4,7 @@
 [[images/sprints/sprint1/before.PNG]]
 
 ### After
-TBD
+[[images/sprints/sprint1/after.PNG]]
 
 
 ## Retrospective
