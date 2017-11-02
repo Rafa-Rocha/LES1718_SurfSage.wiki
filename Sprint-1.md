@@ -19,5 +19,7 @@ Next sprint, we will start splitting tasks between team members, so that we can 
 
 ## Review
 Both the task and User Story scheduled for this sprint were completed.
+
 Therefore, the App can now search for a location inputed by the user and get its coordinates, through Google's APIs.
+
 Furthermore, with the API keys gathered in this sprint, it will be possible to accomplish the next User Stories.
