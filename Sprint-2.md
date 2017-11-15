@@ -7,7 +7,7 @@ TBD
 TBD
 
 ## Retrospective
-**Did well:** We were able to add and deliver more user stories than the last sprint, by assigning each one of them to groups of two or three elements of the group, according to their skills and preferences.
+**Did well:** We were able to deliver more user stories than the last sprint, by assigning each one of them to groups of two or three elements of the group, according to their skills and preferences.
 
 **Do differently:** Team work and cooperation was lacking, needing more communication and planning. The sprint's user stories should be worked on in advance, rather than leaving them to the last minute.
 
