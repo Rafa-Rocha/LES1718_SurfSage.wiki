@@ -3,7 +3,7 @@
 ### Before
 (We forgot to take a screenshot of this iteration's backlog. Thus, the sprint's backlog will be in a text list. We apologise in advance.)
 
-**Current Iteration/Backlog**
+**Current Iteration/Backlog: 1-14 Nov**
 * Feature: User selects a location to save it in the system.
 * Feature: User checks all saved locations and their weather status.
 * Feature: User removes an added location.
