@@ -20,7 +20,7 @@
 **Puzzles:** Most team member are employed, and it's quite hard to figure out a better work flow.
 
 ## Review
-Two of three user stories were accomplished.
+Two of three user stories were accomplished: "User selects a location to save it in the system" and "User removes an added location" were accomplished, while "User checks all saved locations and their weather status" was not completed in time.
 
 The app can now store and delete locations selected by the user.
 
