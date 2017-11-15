@@ -15,6 +15,9 @@ TBD
 
 ## Review
 Two of three user stories were accomplished.
+
 The app can now store and delete locations selected by the user.
+
 While the app can display all saved locations, it still can't show a location's current weather and tidal conditions.
+
 Furthermore, a chore pertaining to refactoring code was also accomplished, making it easier to work with and improving productivity.
