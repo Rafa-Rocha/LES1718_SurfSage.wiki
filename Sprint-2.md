@@ -1,7 +1,13 @@
 ## Pivot Tracker
 
 ### Before
-TBD
+(We forgot to take a screenshot of this iteration's backlog. Thus, the sprint's backlog will be in a text list. We apologise in advance.)
+
+**Current Iteration/Backlog**
+* Feature: User selects a location to save it in the system.
+* Feature: User checks all saved locations and their weather status.
+* Feature: User removes an added location.
+* Chore: Refactor code
 
 ### After
 [[images/sprints/sprint2/after.PNG]]
