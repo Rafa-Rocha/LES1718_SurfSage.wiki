@@ -4,7 +4,7 @@
 TBD
 
 ### After
-TBD
+[[images/sprints/sprint2/after.PNG]]
 
 ## Retrospective
 **Did well:** We were able to deliver more user stories than the last sprint, by assigning each one of them to groups of two or three elements of the group, according to their skills and preferences.
