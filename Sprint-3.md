@@ -4,7 +4,7 @@
 [[images/sprints/sprint3/before.PNG]]
 
 ### After
-TBD
+[[images/sprints/sprint3/after.PNG]]
 
 ## Retrospective
 **Did well:** Since team members are finally starting to know each other, task distribution has become more efficient.
