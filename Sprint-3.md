@@ -14,4 +14,4 @@ TBD
 **Puzzles:** TBD
 
 ## Review
-The team was able to accomplish all goals for this sprint.
+The team was able to accomplish all goals for this sprint. Therefore, the app is now able to show both the current status and a more detailed report of a location's weather and tidal conditions.
