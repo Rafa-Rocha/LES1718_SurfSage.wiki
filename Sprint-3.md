@@ -7,10 +7,11 @@
 TBD
 
 ## Retrospective
-**Did well:** TBD
+**Did well:** Since team members are finally starting to know each other, task distribution has become more efficient.
 
-**Do differently:** TBD
+**Do differently:** The team still needs to establish better communication between team members. Also, the team should get better at estimating development time and effort. 
 
 **Puzzles:** TBD
+
 ## Review
-TBD
+The team was able to accomplish all goals for this sprint.
