@@ -13,11 +13,12 @@
 [[images/sprints/sprint4/after.PNG]]
 
 ## Retrospective
-**Did well:** TBD
+**Did well:** The team members were able to successfully cooperate with each other and managed to complete their tasks on time.
 
-**Do differently:** TBD
+**Do differently:** The team still needs to improve their communication and be able to better manage their tasks.
 
 **Puzzles:** TBD
 
 ## Review
-TBD
+This sprint went very well, since the team managed to complete all tasks.
+Thus, the app now has a new and more visually appealing UI, the user can now switch the app's ruler units (from celsius to fahrenheit, and vice versa), there are more Unit Tests, and the app is now being monitored by Jenkins.
