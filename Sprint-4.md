@@ -3,7 +3,7 @@
 ### Before
 (We forgot to take a screenshot of this iteration's backlog. Thus, the sprint's backlog will be in a text list. We apologise in advance.)
 
-**Current Iteration/Backlog: 30-13 Nov**
+**Current Iteration/Backlog: 30-13 Dec**
 * Chore: Install Jenkins to build an apk.(RR, GU)
 * Feature: User changes ruler units. (RR)
 * Chore: Develop more Unit Tests. (RR, GU, FP)
