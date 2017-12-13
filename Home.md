@@ -6,3 +6,5 @@ Here you can find all documentation pertaining to the project's concept and desi
 * [[UI Mockups|UI Mockups]]
 * [[Acceptance Tests|Acceptance Tests]]
 * [[Sprints|Sprints]]
+
+* [[User Manual|User Manual]]
