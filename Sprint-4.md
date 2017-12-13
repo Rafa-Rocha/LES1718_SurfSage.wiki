@@ -17,7 +17,7 @@
 
 **Do differently:** The team still needs to improve their communication and be able to better manage their tasks.
 
-**Puzzles:** TBD
+**Puzzles:** -
 
 ## Review
 This sprint went very well, since the team managed to complete all tasks.
