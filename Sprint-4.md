@@ -23,4 +23,4 @@
 This sprint went very well, since the team managed to complete all tasks.
 Thus, the app now has a new and more visually appealing UI, the user can now switch the app's ruler units (from celsius to fahrenheit, and vice versa), there are more Unit Tests, and the app is now being monitored by Jenkins.
 
-Jenkins, in particular, is able to run the project's Unit Tests, build the app into an APK, and serve it on a link (http://10.227.243.23/SurfSage.apk). However, the link is only accessible using FEUP's VPN. 
+Jenkins, in particular, is able to run the project's Unit Tests, build the app into an APK, and serve it on a link (http://10.227.243.23/SurfSage.apk). It must be noted that the link is only accessible using FEUP's VPN. 
