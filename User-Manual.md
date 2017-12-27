@@ -1,6 +1,7 @@
 ### Prerequisites
 Supported Operating System
 * Android
+
 Other
 * Internet Connection
 
