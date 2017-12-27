@@ -50,6 +50,6 @@ Pull left, on the location that you want to remove, and press the "DELETE "butto
 
 By pressing a location, you will be redirected, to a screen where you can check more detailed statistics.
 
-![Detailed Stats](https://i.imgur.com/bqzkkX6.png)
+![Detailed Stats](https://i.imgur.com/ujvxCQt.png)
 
 To go back, just press the Bottom Right button, as marked in the image in red.
