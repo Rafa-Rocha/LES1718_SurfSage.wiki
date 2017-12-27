@@ -16,4 +16,7 @@ Choose wich one you'd like to check first.
 
 ## Home Screen
 
+After adding your first location, it will be available to check there statistics at your home screen.
 ![Home](https://i.imgur.com/jNacrFC.png)
+
+Next, just press the location you've just added and you will redirected to the another screen, where you can check more detailed statistics.
