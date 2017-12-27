@@ -37,3 +37,12 @@ Using the "Plus" symbol, you can add another statistics, that will we saved in y
 
 Pull left, on the location that you want to remove, and press the "DELETE "button.
 ![Remove Location](https://i.imgur.com/rnPxOSB.png)
+
+
+## Detailed Statistics
+
+By pressing a location, you will be redirected, to a screen where you can check more detailed statistics.
+
+![Detailed Stats](https://i.imgur.com/bqzkkX6.png)
+
+To go back, just press the Bottom Right button, as marked in the image in red.
