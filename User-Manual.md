@@ -35,5 +35,5 @@ Using the "Plus" symbol, you can add another statistics, that will we saved in y
 
 ## Remove Locations
 
-Pull left, on the location that you want to remove, and press the remove button.
+Pull left, on the location that you want to remove, and press the "DELETE "button.
 ![Remove Location](https://i.imgur.com/rnPxOSB.png)
