@@ -13,3 +13,7 @@ Start typing the first letters of the location you want to Surf. The autocomplet
 ![Search Function](https://i.imgur.com/5rm9DxK.png)
 
 Choose wich one you'd like to check first.
+
+## Home Screen
+
+![Home](https://i.imgur.com/jNacrFC.png)
