@@ -10,6 +10,6 @@ Press "Add Location" to add your first location!
 
 Start typing the first letters of the location you want to Surf. The autocomplete function will give you a list of wich places to choose.
 
-![Search Function](blob:https://imgur.com/9b60b379-f018-4be7-a1b6-25286ffbce7b)
+![Search Function](blob:https://i.imgur.com/5rm9DxK.png)
 
 Choose wich one you'd like to check first.
