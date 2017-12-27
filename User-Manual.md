@@ -20,3 +20,20 @@ After adding your first location, it will be available to check there statistics
 ![Home](https://i.imgur.com/jNacrFC.png)
 
 Next, just press the location you've just added and you will redirected to the another screen, where you can check more detailed statistics.
+
+## Change Units Function
+
+Using the Cº/Fº button you can change Units of Temperature: from fahrenheit to celsius and back.
+![Change Units](https://i.imgur.com/sAHQEgs.png)
+
+## Add another location
+
+Using the "Plus" symbol, you can add another statistics, that will we saved in your app, and can be easily accessed the next time the user opens the app.
+
+![Add another location](https://i.imgur.com/bk7B7tI.png)
+
+
+## Remove Locations
+
+Pull left, on the location that you want to remove, and press the remove button.
+![Remove Location](https://i.imgur.com/rnPxOSB.png)
