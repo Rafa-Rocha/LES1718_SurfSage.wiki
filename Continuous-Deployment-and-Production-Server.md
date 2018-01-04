@@ -6,7 +6,7 @@ As such, Jenkins runs two jobs:
 [[images/continuousDeployment/jenkins.PNG]]
 
 ### Job: LES1718_SurfSage
-Every day at 09:00, the job runs the application's unit tests. If all unit tests are successful, Jenkins builds the app into an APK, signs it with a signing key, and allows anyone to download it through the link: http://10.227.243.23/SurfSage.apk
+This job is executed every day at 09:00. First, it runs the application's unit tests. If all unit tests are successful, Jenkins builds the app into an APK, signs it with a signing key, and allows anyone to download it through the link: http://10.227.243.23/SurfSage.apk
 
 The link is only accessible using FEUP's VPN.
 
