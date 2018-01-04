@@ -4,6 +4,11 @@ As such, Jenkins runs two jobs:
 * Serve LES1718_SurfSage
 
 
+
+[[images/continuousDeployment/jenkins.png]]
+
+
+
 ### Job: LES1718_SurfSage
 First, the job runs the application's unit tests. If all unit tests are successful, Jenkins builds the app into an APK, signs it with a signing key, and allows anyone to download it through the link: http://10.227.243.23/SurfSage.apk
 
