@@ -7,6 +7,6 @@ Here you can find all documentation pertaining to the project's concept and desi
 * [[UI Mockups|UI Mockups]]
 * [[Acceptance Tests|Acceptance Tests]]
 * [[Sprints|Sprints]]
-* [[Continuous Integration and Continuous Deployment|Continuous Integration and Continuous Deployment]]
+* [[Continuous Deployment and Production Server|Continuous Deployment and Production Server]]
 
 * [[User Manual|User Manual]]
