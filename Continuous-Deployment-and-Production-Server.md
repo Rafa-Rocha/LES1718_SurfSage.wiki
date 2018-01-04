@@ -19,3 +19,5 @@ This job deploys the SurfSage app into a Heroku hosting cloud. Through this, we 
 [[images/continuousDeployment/heroku.PNG]]
 
 The app can be accessed publicly through the link: https://surf-sage.herokuapp.com/
+
+[[images/continuousDeployment/app.PNG]]
