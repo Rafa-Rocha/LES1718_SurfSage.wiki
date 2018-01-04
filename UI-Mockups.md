@@ -13,4 +13,4 @@
 [[images/uiMockups/surfguru.png]]
 
 ## Removing a saved location
-[[images/uiMockups/removeLocation.png]]
+[[images/uiMockups/removeLocation.jpg]]
