@@ -5,7 +5,7 @@ As such, Jenkins runs two jobs:
 
 
 
-[[images/continuousDeployment/jenkins.png]]
+[[images/continuousDeployment/jenkins.PNG]]
 
 
 
