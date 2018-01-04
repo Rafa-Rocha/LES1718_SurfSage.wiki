@@ -13,6 +13,6 @@ The link is only accessible using FEUP's VPN.
 Finally, this job will then start another job, "Serve LES1718_SurfSage".
 
 ### Serve LES1718_SurfSage
-This job deploys the SurfSage app into a Heroku hosting cloud. Through this, we can check the current status of the app without needing to download the apk. The app can be accessed publicly through the link: https://surf-sage.herokuapp.com/
+This job deploys the SurfSage app into a Heroku hosting cloud. Through this, we can check the current status of the app without needing to download the APK. Effectively, we are able to easily access the application and its hosting platform anywhere, using any device.
 
-This was done so we could easily access it anywhere, using any device.
+The app can be accessed publicly through the link: https://surf-sage.herokuapp.com/
