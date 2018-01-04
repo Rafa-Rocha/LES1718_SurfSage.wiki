@@ -3,7 +3,7 @@
 [[images/uiMockups/logo_black.png]]
 
 ## UI panels for every step
-[[images/uiMockups/surf_sage_mockup.jpg]]
+[[images/uiMockups/surf_sage_mockup.png]]
 [[images/uiMockups/GUI_Mockup_panels.jpg]]
 
 ## Home Menu
