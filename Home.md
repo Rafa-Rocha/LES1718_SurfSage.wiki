@@ -6,7 +6,7 @@ Here you can find all documentation pertaining to the project's concept and desi
 * [[Technologies|Technologies]]
 * [[UI Mockups|UI Mockups]]
 * [[Acceptance Tests|Acceptance Tests]]
-* [[Unit Testing|Acceptance Tests]]
+* [[Unit Testing|Unit Test]]
 * [[Sprints|Sprints]]
 * [[Continuous Deployment and Production Server|Continuous Deployment and Production Server]]
 
